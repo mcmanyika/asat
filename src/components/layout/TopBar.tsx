@@ -1,4 +1,4 @@
-import { Clock3, Mail, Phone } from "lucide-react";
+import { Clock3, Phone } from "lucide-react";
 import { Container } from "@/components/shared/Container";
 import {
   FacebookIcon,
@@ -22,8 +22,7 @@ export function TopBar() {
   const contact = getConfiguredContactFields();
   const socialLinks = getConfiguredSocialLinks();
 
-  const hasContact =
-    contact.phone || contact.email || contact.businessHours;
+  const hasContact = contact.phone || contact.businessHours;
   const hasContent = hasContact || socialLinks.length > 0;
 
   if (!hasContent) return null;
@@ -39,15 +38,6 @@ export function TopBar() {
             >
               <Phone className="size-3.5" aria-hidden />
               <span>{contact.phone}</span>
-            </a>
-          ) : null}
-          {contact.email ? (
-            <a
-              href={`mailto:${contact.email}`}
-              className="inline-flex items-center gap-1.5 transition hover:text-accent-cyan"
-            >
-              <Mail className="size-3.5" aria-hidden />
-              <span>{contact.email}</span>
             </a>
           ) : null}
           {contact.businessHours ? (
