@@ -11,8 +11,8 @@ export const systems: SystemItem[] = [
       "End-to-end ERP with built-in AI, role-based workspaces and native Microsoft cloud integration.",
     description:
       "Microsoft Dynamics 365 Business Central connects general ledger, cash flow, inventory, warehousing, purchasing, sales, project accounting and manufacturing on a single codebase. It includes Copilot assistance, workflow automation via Power Automate, and specialized AI agents such as expense, sales order and payables agents. Role Centers customize home screens and quick actions to match each user's daily tasks. Native Microsoft integration works directly inside Outlook, Excel, Teams and Power BI, reducing app switching and manual data entry. The scalable cloud model is hosted by Microsoft with automatic biannual feature updates, managed security and modular growth from Essentials to Premium plans. Architecture expands through APIs, the Power Platform and third-party add-ons — including retail and hospitality extensions — as needs evolve.",
-    image: "/images/systems/business-central.png",
-    imageAlt: "Enterprise business management system interface",
+    image: "/images/solutions/microsoft-dynamics-365-business-central.png",
+    imageAlt: "Microsoft Dynamics 365 Business Central",
     highlights: [
       "End-to-end finance, inventory, purchasing, sales and manufacturing",
       "Built-in Copilot, Power Automate and specialized AI agents",
