@@ -81,8 +81,8 @@ export const systems: SystemItem[] = [
       "Restaurant POS linked to Business Central with tablet ordering, table management and offline support.",
     description:
       "ASAT Restaurant POS provides one source of truth linked to Microsoft Dynamics 365 Business Central. It supports tablet ordering, table management, automatic sales sync, offline POS functionality, different permission levels, proper cash-up reports, ZIMRA-compliant FDMS and integrated swipe machines.",
-    image: "/images/systems/restaurant-pos.png",
-    imageAlt: "Restaurant point-of-sale system",
+    image: "/images/solutions/restaurant-pos.png",
+    imageAlt: "Modern restaurant POS service scene",
     highlights: [
       "One source of truth linked to Microsoft Dynamics Business Central",
       "Tablet capability for ordering",
