@@ -32,7 +32,7 @@ export const systems: SystemItem[] = [
       "Retail POS linked to Business Central with offline capability, ZIMRA compliance and full audit trail.",
     description:
       "ASAT Retail POS provides one source of truth linked to Microsoft Dynamics 365 Business Central. Sales sync automatically, stores can keep trading with offline POS functionality, and teams work with different permission levels, proper cash-up reports, ZIMRA-compliant FDMS, integrated swipe machines, a change solution and a full audit trail.",
-    image: "/images/systems/retail-pos.png",
+    image: "/images/solutions/retail-pos.png",
     imageAlt: "Retail point-of-sale system",
     highlights: [
       "One source of truth linked to Microsoft Dynamics Business Central",
@@ -56,8 +56,8 @@ export const systems: SystemItem[] = [
       "Pharmacy POS linked to Business Central with health-provider integration and ZIMRA compliance.",
     description:
       "ASAT Pharmacy POS provides one source of truth linked to Microsoft Dynamics 365 Business Central and is fully integrated into health service providers. Sales sync automatically, pharmacies can continue trading offline, and operations are supported with permission controls, cash-up reports, ZIMRA-compliant FDMS, integrated swipe machines, a change solution and a full audit trail.",
-    image: "/images/systems/pharmacy-pos.png",
-    imageAlt: "Pharmacy point-of-sale system",
+    image: "/images/solutions/pharmacy-pos.png",
+    imageAlt: "Modern pharmacy checkout scene",
     highlights: [
       "One source of truth linked to Microsoft Dynamics Business Central",
       "Fully integrated into health service providers",
