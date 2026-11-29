@@ -11,8 +11,8 @@ export const solutions: SolutionItem[] = [
       "Business-focused endpoint protection and malware prevention.",
     description:
       "Antivirus and endpoint protection solutions help organizations reduce the risk of malware and related threats across workstations and devices. ASAT Technologies advises on business-oriented protection approaches that fit your infrastructure.",
-    image: "/images/divisions/it-solutions-photo.png",
-    imageAlt: "Endpoint security and antivirus protection",
+    image: "/images/solutions/antivirus.png",
+    imageAlt: "Modern office cybersecurity dashboard",
     highlights: [
       "Endpoint malware prevention",
       "Business-focused protection options",
@@ -29,8 +29,8 @@ export const solutions: SolutionItem[] = [
       "Network security and protection against unauthorized access.",
     description:
       "Firewall solutions form a foundational layer of network security. ASAT Technologies helps businesses evaluate firewall approaches that protect connectivity while supporting operational requirements.",
-    image: "/images/divisions/it-solutions-photo.png",
-    imageAlt: "Network firewall security",
+    image: "/images/solutions/firewalls.png",
+    imageAlt: "Firewall protection in a data center",
     highlights: [
       "Unauthorized access protection",
       "Network perimeter security",
@@ -47,8 +47,8 @@ export const solutions: SolutionItem[] = [
       "Reliable connectivity, network equipment and business infrastructure.",
     description:
       "Reliable networking underpins modern business systems and communications. ASAT Technologies supports organizations with networking solutions that keep people, devices and services connected.",
-    image: "/images/solutions/network-server.png",
-    imageAlt: "Business network and server infrastructure",
+    image: "/images/solutions/networking.png",
+    imageAlt: "Network technicians working in a data center",
     highlights: [
       "Business connectivity",
       "Network equipment guidance",
