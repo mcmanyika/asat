@@ -68,9 +68,11 @@ export default function AboutPage() {
                 Mission
               </h2>
               <p className="mt-5 text-base leading-relaxed text-secondary-text sm:text-lg">
-                To simplify and strengthen business operations by uniting
-                reliable hardware, tailored software systems, robust
-                cybersecurity, and proven strategic advice.
+                To empower businesses with scalable, sophisticated, and secure
+                technology solutions by integrating reliable hardware, tailored
+                software systems, robust cybersecurity, and strategic expertise
+                to drive operational excellence, innovation, and sustainable
+                growth.
               </p>
             </div>
           </div>
