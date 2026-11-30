@@ -36,9 +36,9 @@ export function Footer() {
             <Image
               src={siteConfig.logo}
               alt={`${siteConfig.name} logo`}
-              width={220}
-              height={72}
-              className="mb-4 h-11 w-auto object-contain sm:h-12"
+              width={160}
+              height={52}
+              className="mb-4 h-8 w-auto object-contain sm:h-9"
             />
             {socialLinks.length > 0 ? (
               <div className="mt-5 flex items-center gap-3">
