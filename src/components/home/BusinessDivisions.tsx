@@ -30,8 +30,8 @@ const divisions = [
       "Microsoft Dynamics 365 Business Central, industry POS systems, electronic labels and connected retail operations.",
     href: "/systems",
     linkLabel: "Explore Business Systems",
-    image: "/images/divisions/business-systems-photo.png",
-    imageAlt: "Point-of-sale terminal for business systems",
+    image: "/images/solutions/microsoft-dynamics-365-business-central.png",
+    imageAlt: "Microsoft Dynamics 365 Business Central",
     icon: MonitorCog,
   },
   {
@@ -40,18 +40,19 @@ const divisions = [
       "Secure, reliable and scalable IT infrastructure including antivirus, firewalls and networking solutions.",
     href: "/solutions",
     linkLabel: "Explore IT Solutions",
-    image: "/images/divisions/it-solutions-photo.png",
-    imageAlt: "Server rack and IT infrastructure",
+    image: "/images/solutions/firewalls.png",
+    imageAlt: "Firewall protection in a data center",
     icon: ShieldCheck,
   },
   {
     title: "ASAT Consulting",
     description:
       "Expert consulting services in retail operations, security analysis and business analytics.",
+
     href: "/consulting",
     linkLabel: "Explore Consulting",
-    image: "/images/divisions/consulting-photo.png",
-    imageAlt: "Business technology consulting environment",
+    image: "/images/solutions/business-analytics.png",
+    imageAlt: "Collaborative business analytics meeting",
     icon: ChartNoAxesCombined,
   },
 ] as const;
