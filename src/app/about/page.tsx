@@ -48,6 +48,35 @@ export default function AboutPage() {
           </div>
         </Container>
       </section>
+
+      <section className="border-t border-border bg-light-bg py-14 md:py-16">
+        <Container>
+          <div className="grid gap-10 md:grid-cols-2 md:gap-12">
+            <div>
+              <div className="mb-4 h-0.5 w-10 bg-accent-cyan" />
+              <h2 className="text-2xl font-bold text-primary-text sm:text-3xl">
+                Vision
+              </h2>
+              <p className="mt-5 text-base leading-relaxed text-secondary-text sm:text-lg">
+                To be the premier, trusted technology partner driving intelligent
+                business transformation across modern enterprises.
+              </p>
+            </div>
+            <div>
+              <div className="mb-4 h-0.5 w-10 bg-accent-cyan" />
+              <h2 className="text-2xl font-bold text-primary-text sm:text-3xl">
+                Mission
+              </h2>
+              <p className="mt-5 text-base leading-relaxed text-secondary-text sm:text-lg">
+                To simplify and strengthen business operations by uniting
+                reliable hardware, tailored software systems, robust
+                cybersecurity, and proven strategic advice.
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
       <CTASection />
     </>
   );

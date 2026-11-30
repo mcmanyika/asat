@@ -30,8 +30,8 @@ const divisions = [
       "Microsoft Dynamics 365 Business Central, industry POS systems, electronic labels and connected retail operations.",
     href: "/systems",
     linkLabel: "Explore Business Systems",
-    image: "/images/solutions/microsoft-dynamics-365-business-central.png",
-    imageAlt: "Microsoft Dynamics 365 Business Central",
+    image: "/images/solutions/collaborative-office-dashboard.png",
+    imageAlt: "Collaborative office dashboard review",
     icon: MonitorCog,
   },
   {

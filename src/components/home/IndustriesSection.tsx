@@ -22,12 +22,24 @@ export async function IndustriesSection() {
               href={industry.href}
               className="group overflow-hidden border border-border bg-white shadow-sm transition-shadow hover:shadow-md"
             >
-              <div className="relative aspect-16/10">
+              <div
+                className={`relative aspect-16/10 ${
+                  industry.image.includes("retail-logo") ||
+                  industry.image.endsWith("/solutions/logo.png")
+                    ? "bg-navy"
+                    : ""
+                }`}
+              >
                 <Image
                   src={industry.image}
                   alt={industry.imageAlt}
                   fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  className={
+                    industry.image.includes("retail-logo") ||
+                    industry.image.endsWith("/solutions/logo.png")
+                      ? "object-contain p-4 transition-transform duration-300 group-hover:scale-[1.02]"
+                      : "object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  }
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 />
               </div>

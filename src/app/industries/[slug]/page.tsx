@@ -110,12 +110,24 @@ async function IndustryDetail({
       <section className="bg-white py-14 md:py-16">
         <Container>
           <div className="grid items-start gap-10 lg:grid-cols-2">
-            <div className="relative aspect-4/3 overflow-hidden border border-border">
+            <div
+              className={`relative aspect-4/3 overflow-hidden border border-border ${
+                industry.image.includes("retail-logo") ||
+                industry.image.endsWith("/solutions/logo.png")
+                  ? "bg-navy"
+                  : ""
+              }`}
+            >
               <Image
                 src={industry.image}
                 alt={industry.imageAlt}
                 fill
-                className="object-cover"
+                className={
+                  industry.image.includes("retail-logo") ||
+                  industry.image.endsWith("/solutions/logo.png")
+                    ? "object-contain p-8"
+                    : "object-cover"
+                }
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>

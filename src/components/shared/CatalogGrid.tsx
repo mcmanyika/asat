@@ -31,7 +31,13 @@ export function CatalogGrid({
       <section className="bg-light-bg py-14 md:py-16">
         <Container>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {items.map((item) => (
+            {items.map((item) => {
+              const isRetailLogo =
+                item.image.includes("/industries/retail-logo") ||
+                item.image.endsWith("/solutions/logo.png");
+              const fit = isRetailLogo ? "contain" : imageFit;
+
+              return (
               <Link
                 key={item.slug}
                 href={item.href}
@@ -39,9 +45,11 @@ export function CatalogGrid({
               >
                 <div
                   className={`relative ${
-                    imageFit === "contain"
-                      ? "aspect-square bg-white p-6"
-                      : "aspect-16/10"
+                    isRetailLogo
+                      ? "aspect-16/10 bg-navy p-6"
+                      : fit === "contain"
+                        ? "aspect-square bg-white p-6"
+                        : "aspect-16/10"
                   }`}
                 >
                   <Image
@@ -49,7 +57,11 @@ export function CatalogGrid({
                     alt={item.imageAlt}
                     fill
                     className={
-                      imageFit === "contain" ? "object-contain p-6" : "object-cover"
+                      isRetailLogo
+                        ? "object-contain p-4"
+                        : fit === "contain"
+                          ? "object-contain p-6"
+                          : "object-cover"
                     }
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
@@ -67,7 +79,8 @@ export function CatalogGrid({
                   </span>
                 </div>
               </Link>
-            ))}
+              );
+            })}
           </div>
         </Container>
       </section>

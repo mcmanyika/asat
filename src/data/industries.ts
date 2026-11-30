@@ -11,8 +11,8 @@ export const industries: IndustryItem[] = [
       "Technology products, POS systems and consulting for retail operations.",
     description:
       "ASAT Technologies supports retail and supermarket businesses with point-of-sale systems, hardware, IT infrastructure and retail consulting designed to improve operational efficiency.",
-    image: "/images/industries/retail.png",
-    imageAlt: "Retail and supermarket technology environment",
+    image: "/images/industries/retail-logo.png",
+    imageAlt: "ASAT Technologies retail and supermarket solutions",
     relatedProducts: ["pos-machines", "cash-drawers", "scanners", "printers"],
     relatedSystems: ["retail-pos", "electronic-label-solution"],
     relatedSolutions: ["networking", "antivirus"],
