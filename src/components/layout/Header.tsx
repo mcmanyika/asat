@@ -24,18 +24,15 @@ export function Header() {
     >
       <TopBar />
       <Container className="flex items-center justify-between gap-4 py-3">
-        <Link href="/" className="flex min-w-0 shrink-0 items-center gap-3">
+        <Link href="/" className="flex min-w-0 shrink-0 items-center">
           <Image
             src={siteConfig.logo}
             alt={`${siteConfig.name} logo`}
-            width={180}
-            height={48}
-            className="h-10 w-auto object-contain sm:h-11"
+            width={220}
+            height={72}
+            className="h-11 w-auto object-contain sm:h-12"
             priority
           />
-          <span className="hidden max-w-[11rem] text-xs leading-snug text-secondary-text lg:block xl:max-w-[13rem]">
-            {siteConfig.tagline}
-          </span>
         </Link>
 
         <DesktopNavigation />

@@ -34,11 +34,11 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="sm:col-span-2 lg:col-span-1">
             <Image
-              src="/images/logo/asat-logo-white.png"
+              src={siteConfig.logo}
               alt={`${siteConfig.name} logo`}
-              width={180}
-              height={48}
-              className="mb-4 h-10 w-auto object-contain"
+              width={220}
+              height={72}
+              className="mb-4 h-11 w-auto object-contain sm:h-12"
             />
             {socialLinks.length > 0 ? (
               <div className="mt-5 flex items-center gap-3">
