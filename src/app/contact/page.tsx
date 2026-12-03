@@ -43,7 +43,7 @@ export default function ContactPage({
                 {contact.address ? (
                   <li className="flex gap-3">
                     <MapPin className="mt-0.5 size-4 text-corporate-blue" />
-                    <span>{contact.address}</span>
+                    <span className="whitespace-pre-line">{contact.address}</span>
                   </li>
                 ) : null}
                 {contact.phone ? (

@@ -12,7 +12,8 @@ export const siteConfig = {
     phone: "+263 78 840 2515" as string,
     email: "info@asattechnologies.com" as string,
     whatsapp: "+263788402515" as string,
-    address: "" as string,
+    address:
+      "90 Domboshava Road,\nBorrowdale\nHarare\nZimbabwe" as string,
     businessHours: "Mon - Fri: 8:00 AM - 5:00 PM" as string,
   },
   socialLinks: {

@@ -115,7 +115,7 @@ export function Footer() {
                 {contact.address ? (
                   <li className="flex gap-2">
                     <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    <span>{contact.address}</span>
+                    <span className="whitespace-pre-line">{contact.address}</span>
                   </li>
                 ) : null}
                 {contact.phone ? (
