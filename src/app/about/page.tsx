@@ -29,21 +29,19 @@ export default function AboutPage() {
           </h2>
           <div className="mt-6 space-y-5 text-base leading-relaxed text-secondary-text">
             <p>
-              ASAT Technologies brings together technology hardware, enterprise
-              business systems, IT infrastructure and professional consulting to
-              help organizations operate with greater clarity and confidence.
+              ASAT Technologies is a forward-thinking enterprise technology and
+              business solutions provider dedicated to empowering modern
+              organizations. While we are a dynamic new company, we are backed by
+              a team of seasoned professionals with over 20 years of industry
+              experience.
             </p>
             <p>
-              From point-of-sale environments and business technology products to
-              Microsoft Dynamics 365 Business Central, electronic labels,
-              cybersecurity, business intelligence and advisory services, our
-              approach is practical, enquiry-driven and focused on sustainable
-              business outcomes.
-            </p>
-            <p>
-              We do not claim unverified partnerships, awards or customer
-              statistics. Every engagement starts with understanding your
-              requirements and recommending solutions that fit.
+              By combining fresh agility with two decades of proven technical and
+              business expertise, we help organizations streamline operations,
+              strengthen security, and scale with confidence. Whether upgrading
+              point-of-sale systems, deploying enterprise resource planning
+              software, or securing company networks, ASAT Technologies serves as
+              a trusted end-to-end technology partner.
             </p>
           </div>
         </Container>
