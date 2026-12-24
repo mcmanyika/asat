@@ -26,7 +26,10 @@ export function Footer() {
   const contact = getConfiguredContactFields();
   const socialLinks = getConfiguredSocialLinks();
   const hasContact =
-    contact.address || contact.phone || contact.businessHours;
+    contact.address ||
+    contact.phone ||
+    contact.phoneSecondary ||
+    contact.businessHours;
 
   return (
     <footer className="bg-navy text-white">
@@ -126,6 +129,17 @@ export function Footer() {
                     >
                       <Phone className="size-4" aria-hidden />
                       {contact.phone}
+                    </a>
+                  </li>
+                ) : null}
+                {contact.phoneSecondary ? (
+                  <li>
+                    <a
+                      href={`tel:${contact.phoneSecondary.replace(/\s+/g, "")}`}
+                      className="inline-flex items-center gap-2 hover:text-white"
+                    >
+                      <Phone className="size-4" aria-hidden />
+                      {contact.phoneSecondary}
                     </a>
                   </li>
                 ) : null}

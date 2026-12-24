@@ -9,9 +9,10 @@ export const siteConfig = {
   logo: "/images/logo/asat-logo.png",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://asat.example.com",
   contact: {
-    phone: "+263 78 840 2515" as string,
+    phone: "+263 791344444" as string,
+    phoneSecondary: "+263 791400000" as string,
     email: "info@asattechnologies.com" as string,
-    whatsapp: "+263788402515" as string,
+    whatsapp: "+263791344444" as string,
     address:
       "90 Domboshava Road,\nBorrowdale\nHarare\nZimbabwe" as string,
     businessHours: "Mon - Fri: 8:00 AM - 5:00 PM" as string,
@@ -43,6 +44,9 @@ export function getConfiguredContactFields() {
   return {
     phone: hasValue(siteConfig.contact.phone)
       ? siteConfig.contact.phone
+      : null,
+    phoneSecondary: hasValue(siteConfig.contact.phoneSecondary)
+      ? siteConfig.contact.phoneSecondary
       : null,
     email: hasValue(siteConfig.contact.email)
       ? siteConfig.contact.email
